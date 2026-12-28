@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía Yoli de Colón</title>
+<meta name="claude:search" content="Guía turística digital de Colón, Entre Ríos, para huéspedes de Yoli B&amp;B. Reúne termas, El Palmar, paseos náuticos, bodegas, gastronomía, agenda de eventos y consejos prácticos, con enlaces a la información oficial. Página tipo app móvil con selector de idioma español y portugués.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#10201a);--ink:light-dark(#16261f,#eef3ec);--soft:light-dark(#4d5e55,#b9c7bd);--green:light-dark(#1f5c45,#7fd1ab);--sun:#f2b33d;--river:light-dark(#2a6f97,#7cc3e8);--card:light-dark(#ffffff,#183026);--line:light-dark(#e4ddcc,#2a4538)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0}
+a{color:var(--green)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--green);color:#fff;position:relative;overflow:hidden}
+:root[data-theme=dark] header,header{--g:#1f5c45}
+header .top{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.brand{font-weight:700;letter-spacing:.02em}
+.lang{display:flex;gap:6px}
+.lang button{font:600 14px Figtree,sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:#1f5c45}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:end;padding:10px 0 0}
+.hero h1{font-size:clamp(34px,7vw,52px);color:#fff}
+.hero p{color:#e3f1e9;font-size:17px;max-width:30em}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero svg{max-height:200px}}
+</style>
+<header>
+ <div class="wrap">
+  <div class="top"><span class="brand">Yoli B&amp;B · Colón</span>
+   <div class="lang" role="group" aria-label="Idioma"><button id="b-es" data-l="es" aria-pressed="true">ES</button><button id="b-pt" data-l="pt" aria-pressed="false">PT</button></div>
+  </div>
+  <div class="hero">
+   <div style="padding-bottom:26px">
+    <h1 data-t="h1">Tu guía de Colón</h1>
+    <p data-t="intro">Todo lo que necesitás para disfrutar Colón: termas, río, palmares, sabores y paseos. Guardá esta página en favoritos: los enlaces llevan a la información oficial y siempre actualizada.</p>
+   </div>
+   <svg viewBox="0 0 420 260" aria-hidden="true">
+    <circle cx="320" cy="78" r="44" fill="#f2b33d"/>
+    <path d="M0 190 Q105 172 210 188 T420 182 V260 H0Z" fill="#2a6f97"/>
+    <path d="M0 214 Q105 200 210 214 T420 208 V260 H0Z" fill="#1b5776"/>
+    <g stroke="#0f3a2b" stroke-width="5" fill="none" stroke-linecap="round">
+     <path d="M90 196 C92 150 96 120 104 92"/><path d="M160 196 C158 160 156 130 150 104"/><path d="M230 196 C232 170 236 146 244 124"/>
+    </g>
+    <g fill="#0f3a2b">
+     <path d="M104 92 q-34 -6 -52 14 q26 -10 52 -14zm0 0 q30 -16 54 -4 q-30 -4 -54 4zm0 0 q-14 -30 -40 -34 q22 12 40 34zm0 0 q12 -30 38 -34 q-22 12 -38 34zm0 0 q-26 10 -34 34 q14 -22 34 -34z"/>
+     <path d="M150 104 q-30 -8 -48 10 q24 -8 48 -10zm0 0 q28 -14 50 -2 q-28 -4 -50 2zm0 0 q-12 -26 -34 -30 q18 10 34 30zm0 0 q10 -26 34 -30 q-20 10 -34 30z"/>
+     <path d="M244 124 q-28 -6 -44 10 q22 -8 44 -10zm0 0 q26 -12 46 -2 q-26 -4 -46 2zm0 0 q-10 -24 -30 -28 q16 10 30 28zm0 0 q10 -24 30 -28 q-18 10 -30 28z"/>
+    </g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<style>
+nav.scroll{display:flex;gap:8px;padding:12px 18px;max-width:1000px;margin:0 auto;white-space:nowrap}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:20px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2;background:var(--bg)}}
+section{padding:26px 0}
+section h2{font-size:clamp(26px,5vw,36px);margin-bottom:6px}
+.lead{color:var(--soft);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.c h3{font-size:20px}
+.c p{margin:0;color:var(--soft);font-size:15px}
+.c a.go{margin-top:auto;font-weight:700;text-decoration:none;padding-top:6px}
+.tag{font-size:13px;font-weight:700;color:var(--river)}
+details.x summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:6px}details.x summary::-webkit-details-marker{display:none}
+.more{font-weight:700;color:var(--green);font-size:15px}details[open] .more{display:none}
+details.x ul{list-style:none;margin:6px 0 0;padding:10px 0 0;border-top:1px solid var(--line);display:grid;gap:6px;font-size:15px}details.x li b{display:block;font-size:13px;color:var(--soft)}
+</style>
+<nav class="scroll" aria-label="Secciones">
+ <a href="#rio" data-t="n1">Río y clima</a><a href="#hacer" data-t="n2">Qué hacer</a><a href="#comer" data-t="n3">Dónde comer</a><a href="#agenda" data-t="n4">Agenda</a><a href="#tips" data-t="n5">Consejos</a>
+</nav>
+
+<main class="wrap">
+
+<style>
+.river{background:var(--river);color:#fff;border-radius:18px;padding:20px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+.river p{margin:0 0 10px;color:#eaf5fb}
+.river a{color:#fff;font-weight:700}
+.links{display:flex;flex-direction:column;gap:8px}
+.links a{background:rgba(255,255,255,.16);padding:10px 14px;border-radius:12px;text-decoration:none}
+@media(max-width:640px){.river{grid-template-columns:1fr}}
+</style>
+<section id="rio">
+ <h2 data-t="rio-h">El río y el clima</h2>
+ <div class="river">
+  <div>
+   <p data-t="rio-1">Colón tiene, normalmente, una costa con playas de arena blanca sobre el río Uruguay. Cuando el río crece, algunas playas, la costanera y parte del puerto se cierran o se achican.</p>
+   <p data-t="rio-2">Las termas, el centro y los paseos funcionan con normalidad. Antes de meterte al agua, fijate qué playas están habilitadas y elegí las que tienen guardavidas.</p>
+  </div>
+  <div class="links">
+   <a href="https://contenidosweb.prefecturanaval.gob.ar/alturas/" data-t="rio-l1">Altura del río hoy (Prefectura Naval) →</a>
+   <a href="https://www.smn.gob.ar/" data-t="rio-l2">Pronóstico del tiempo (SMN) →</a>
+   <a href="https://turismocolon.s.gy/mapas" data-t="rio-l3">Mapas y planos de la ciudad →</a>
+  </div>
+ </div>
+</section>
+
+<section id="hacer">
+ <h2 data-t="hacer-h">Qué hacer</h2>
+ <p class="lead" data-t="hacer-l">Lo imperdible, a pocos minutos del depto. Tocá cada tarjeta para ver horarios, precios y contactos.</p>
+ <div class="grid" id="g-hacer"></div>
+</section>
+
+<section id="comer">
+ <h2 data-t="comer-h">Dónde comer</h2>
+ <p class="lead" data-t="comer-l">Nuestros favoritos. Recordá que muchos lugares abren recién a la noche.</p>
+ <div class="grid" id="g-comer"></div>
+</section>
+
+<section id="agenda">
+ <h2 data-t="ag-h">Agenda y fiestas</h2>
+ <div class="grid">
+  <div class="c"><span class="tag" data-t="ag-t1">Siempre actualizado</span><h3 data-t="ag-1">Agenda de eventos</h3><p data-t="ag-1p">Shows, ferias y actividades de la semana.</p><a class="go" href="https://turismocolon.s.gy/eventos" data-t="ver">Ver →</a></div>
+  <div class="c"><span class="tag" data-t="ag-t2">Noches con música</span><h3 data-t="ag-2">Gastronomía con show</h3><p data-t="ag-2p">Cenas con música en vivo y peñas.</p><a class="go" href="https://turismocolon.s.gy/gastroshow" data-t="ver">Ver →</a></div>
+  <div class="c"><span class="tag" data-t="ag-t3">Navidad y Año Nuevo</span><h3 data-t="ag-3">Propuestas para las fiestas</h3><p data-t="ag-3p">Restaurantes que abren en las fiestas.</p><a class="go" href="https://www.colonturismo.tur.ar/fiestas/" data-t="ver">Ver →</a></div>
+  <div class="c"><span class="tag" data-t="ag-t4">Artesanos</span><h3 data-t="ag-4">Ferias artesanales</h3><p data-t="ag-4p">Costanera, Manos del Puerto y La Casona.</p><a class="go" href="https://turismocolon.s.gy/feriasartesanales" data-t="ver">Ver →</a></div>
+ </div>
+</section>
+
+<style>
+.tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.tip{border-inline-start:5px solid var(--sun);background:var(--card);border-radius:10px;padding:14px 16px}
+.tip b{display:block;font-size:17px;margin-bottom:2px}
+.tip span{color:var(--soft);font-size:15px}
+</style>
+<section id="tips">
+ <h2 data-t="tips-h">Consejos de la casa</h2>
+ <div class="tips" id="g-tips"></div>
+</section>
+
+<style>footer{color:var(--soft);font-size:13px;padding:0 0 30px}footer a{font-weight:700}</style>
+<footer><span data-t="foot">Información: Secretaría de Turismo de Colón (diciembre 2026). Horarios y precios pueden cambiar: confirmalos con cada lugar.</span> <a href="https://www.instagram.com/yolibnb/">Instagram @yolibnb</a></footer>
+</main>
+
+<script>
+{
+const T={es:{},pt:{
+h1:"Seu guia de Colón",intro:"Tudo o que você precisa para curtir Colón: termas, rio, palmeiras, sabores e passeios. Salve esta página nos favoritos: os links levam à informação oficial e sempre atualizada.",
+n1:"Rio e clima",n2:"O que fazer",n3:"Onde comer",n4:"Agenda",n5:"Dicas",
+"rio-h":"O rio e o clima","rio-1":"Normalmente Colón tem uma orla com praias de areia branca à beira do rio Uruguai. Quando o rio enche, algumas praias, a costanera e parte do porto ficam fechadas ou menores.","rio-2":"As termas, o centro e os passeios funcionam normalmente. Antes de entrar na água, verifique quais praias estão liberadas e prefira as que têm salva-vidas.","rio-l1":"Altura do rio hoje (Prefectura Naval) →","rio-l2":"Previsão do tempo (SMN) →","rio-l3":"Mapas da cidade →",
+"hacer-h":"O que fazer","hacer-l":"O imperdível, a poucos minutos do apartamento. Toque em cada cartão para ver horários, preços e contatos.",
+"comer-h":"Onde comer","comer-l":"Nossos favoritos. Lembre que muitos lugares só abrem à noite.",
+"ag-h":"Agenda e festas","ag-t1":"Sempre atualizado","ag-1":"Agenda de eventos","ag-1p":"Shows, feiras e atividades da semana.","ag-t2":"Noites com música","ag-2":"Gastronomia com show","ag-2p":"Jantares com música ao vivo.","ag-t3":"Natal e Ano Novo","ag-3":"Propostas para as festas","ag-3p":"Restaurantes abertos nas festas.","ag-t4":"Artesãos","ag-4":"Feiras de artesanato","ag-4p":"Costanera, Manos del Puerto e La Casona.",ver:"Ver →",
+"tips-h":"Dicas da casa",
+foot:"Informação: Secretaria de Turismo de Colón (dezembro 2026). Horários e preços podem mudar: confirme com cada lugar."}};
+const H=[
+{t:["Termas Colón","Termas Colón"],tag:"Relax",d:["10 piletas termales frente al río (de 32 a 40 °C), parque acuático con toboganes, spa, restaurante y alquiler de batas, toallas y reposeras. En el depto te dejamos vouchers de descuento.","10 piscinas termais de frente para o rio (de 32 a 40 °C), parque aquático com toboáguas, spa, restaurante e aluguel de roupões, toalhas e espreguiçadeiras. No apartamento deixamos vouchers de desconto."],
+ i:[["Dónde","Onde","Batalla de Cepeda 100, al norte de la ciudad"],["Horario","Horário","Todos los días, de 9 a 20"],["Estacionamiento","Estacionamento","$6.000, por orden de llegada"],["WhatsApp","WhatsApp","+54 9 3447 43-4761"]],m:"Termas Colón, Batalla de Cepeda 100, Colón, Entre Ríos"},
+{t:["Parque Nacional El Palmar","Parque Nacional El Palmar"],tag:"Naturaleza",d:["Palmares de yatay únicos, senderos, miradores al río Uruguay y al arroyo Los Loros, y mucha fauna: carpinchos al atardecer, vizcachas de noche y aves temprano. No se admiten mascotas, no hay señal de celular y la entrada se paga en efectivo.","Palmeiras yatay únicas, trilhas, mirantes sobre o rio Uruguai e o arroio Los Loros, e muitos animais: capivaras no fim da tarde, viscachas à noite e aves cedo. Não entram animais de estimação, não há sinal de celular e a entrada se paga em dinheiro."],
+ i:[["Cómo llegar","Como chegar","Por la RN 14, 54 km al norte de Colón"],["Horario","Horário","De diciembre a marzo, de 7 a 19"],["Centro de visitantes","Centro de visitantes","Lun a vie 8 a 18, fines de semana 9 a 17"],["Restaurante","Restaurante","(03447) 493031"]],m:"Parque Nacional El Palmar, Entre Ríos"},
+{t:["Paseos náuticos e islas","Passeios náuticos e ilhas"],tag:"Río",d:["Cruces a las islas, avistaje de aves, kayak y stand up paddle. Escribiles directo para reservar y consultar salidas según el estado del río.","Travessias às ilhas, observação de aves, caiaque e stand up paddle. Fale direto com eles para reservar e ver as saídas conforme o rio."],
+ i:[["Ita I Cora","Ita I Cora","Islas y aves · +54 9 3447 41-4816"],["Abuela Elisa","Abuela Elisa","Islas, aves y pesca · +54 9 3447 52-7899"],["Excursiones Imanol","Excursiones Imanol","Islas, aves y pesca · 3442 58-8327"],["Bahía del Sol","Bahía del Sol","Kayak e islas · Balneario Inkier · 3447 46-3021"],["TRU Kayak","TRU Kayak","Travesías en kayak · +54 9 3442 48-0567"],["SUP Carpe Diem","SUP Carpe Diem","Stand up paddle · 11 6837-7642"]]},
+{t:["Bodegas y viñedos","Vinícolas"],tag:"Sabores",d:["Colón tiene una tradición vitivinícola que vino con los colonos suizos. Consultá antes por visitas y degustaciones.","Colón tem uma tradição de vinho que veio com os colonos suíços. Consulte antes sobre visitas e degustações."],
+ i:[["Casona de Piedra","Casona de Piedra","Bodega boutique, camino a 1º de Mayo · +54 9 3447 43-5022"],["Vulliez Sermet","Vulliez Sermet","Visitas a la bodega, en Colón"],["Altos del Palmar","Altos del Palmar","Ruta 14 km 198 · +54 9 11 6631-9228"],["Vino y Co","Vino y Co","Costanera Quirós 37 · +54 9 3447 52-1773"]]},
+{t:["Molino Forclaz","Molino Forclaz"],tag:"Historia",d:["Molino harinero de una familia de colonos suizos, Monumento Histórico Nacional. Visitas guiadas cada hora, de 30 minutos. En verano hay visitas nocturnas. Si llueve, permanece cerrado.","Moinho de uma família de colonos suíços, Monumento Histórico Nacional. Visitas guiadas a cada hora, de 30 minutos. No verão há visitas noturnas. Se chover, fica fechado."],
+ i:[["Dónde","Onde","Primeros Colonos s/n"],["Bono","Ingresso","$5.000, menores de 10 gratis"],["WhatsApp","WhatsApp","+54 9 3447 57-7133"]],m:"Molino Forclaz, Colón, Entre Ríos"},
+{t:["Palacio San José","Palacio San José"],tag:"Historia",d:["La residencia de Justo José de Urquiza, Museo y Monumento Histórico Nacional. Entrada y visitas guiadas gratis, a las 11 y a las 15. Cerrado los lunes, el 31/12 y el 1/1.","A residência de Justo José de Urquiza, Museu e Monumento Histórico Nacional. Entrada e visitas guiadas grátis, às 11h e às 15h. Fechado às segundas, 31/12 e 1/1."],
+ i:[["Dónde","Onde","Ruta Provincial 39, km 128, Caseros"],["Horario","Horário","Mar a vie 8:30 a 18, sáb y dom 9:30 a 18"],["Teléfono","Telefone","(03442) 438636"]],m:"Palacio San José, Caseros, Entre Ríos"},
+{t:["Fábrica Liebig","Fábrica Liebig"],tag:"Historia",d:["La antigua fábrica de corned beef y extracto de carne que abasteció a soldados en la Primera Guerra Mundial. Visitas guiadas con reserva. Se suspenden por lluvia.","A antiga fábrica de corned beef e extrato de carne que abasteceu soldados na Primeira Guerra Mundial. Visitas guiadas com reserva. Suspensas em caso de chuva."],
+ i:[["Dónde","Onde","Eric Evan 1, Pueblo Liebig"],["Reservas","Reservas","+54 9 3447 40-0261"]],m:"Fábrica Liebig, Pueblo Liebig, Entre Ríos"},
+{t:["Ferias artesanales","Feiras de artesanato"],tag:"Paseo",d:["Artesanías, productos regionales y música, ideales para la tarde y la noche.","Artesanato, produtos regionais e música, ótimos para a tarde e a noite."],
+ i:[["Feria Costanera","Feira Costanera","Costanera Quirós, entre San Martín y Bolívar"],["Manos del Puerto","Manos del Puerto","Costanera Quirós 100"],["La Casona","La Casona","Centro de artesanos, 12 de Abril 106"],["Paseo del Sol","Paseo del Sol","Tucumán y Juan José Paso"]]}];
+const C=[
+["Casa Numa","3 de Febrero 37","Desayunos, almuerzos, meriendas y cenas, todos los días. Probá el tostón de salmón y la torta vasca.","Café, almoço, lanche e jantar, todos os dias. Prove o tostón de salmão e a torta basca."],
+["La Bodeguita","Urquiza 278","Bodegón casero y abundante: parrilladas, empanadas y postres clásicos.","Bodegão caseiro e farto: churrasco, empanadas e sobremesas clássicas."],
+["Bocatto","Colón","Chivitos, pizzas, pastas caseras y platos abundantes.","Chivitos, pizzas, massas caseiras e pratos fartos."],
+["Brown","Sarmiento 6","Pastas caseras, pescado de río y carnes.","Massas caseiras, peixe de rio e carnes."],
+["Distrito Anthony","San Martín 304","Milanesas, pastas y opciones veggie, en un ambiente relajado.","Milanesas, massas e opções vegetarianas, num ambiente descontraído."],
+["Cúrcuma","12 de Abril 311","Sushi armado en el momento, ramen, woks y tragos.","Sushi feito na hora, ramen, wok e drinks."],
+["Agarrame Como Puedas","Lugones 5","Sushi libre con postre incluido.","Rodízio de sushi com sobremesa."],
+["Pelican","Alejo Peyret 11","Tragos de autor y cocina, de jueves a domingo desde las 20.","Drinks de autor e cozinha, de quinta a domingo a partir das 20h."],
+["Ramón Cortez","Delivery 3447-534370","Empanadas caseras para llevar, de 19:30 a 22:30 (lunes y martes cerrado).","Empanadas caseiras para levar, das 19h30 às 22h30 (fecha segunda e terça)."],
+["Tota","Restó","Una de nuestras propuestas preferidas para comer en el centro.","Uma das nossas propostas preferidas para comer no centro."],
+["Cervecería Tractor","Cerveza artesanal","Muy buena cerveza artesanal tirada y empanadas.","Ótima cerveja artesanal e empanadas."],
+["La Gintonería","Peyret 168","Tragos de autor y los mejores gin tonics, para cerrar la noche.","Drinks de autor e os melhores gin tônicas, para fechar a noite."],
+["Gamán Café","Café","Café de especialidad y laminados recién horneados: ideal para desayunar o merendar.","Café especial e folhados fresquinhos: perfeito para o café da manhã ou o lanche."],
+["Cremolatti","Colón","Helado italiano artesanal, a pocas cuadras.","Gelato italiano artesanal, a poucas quadras."]];
+const P=[
+["La siesta","A siesta","Muchos comercios cierran al mediodía y abren desde las 17:30 o 18. La calle 12 de Abril se llena de vida a la tarde y a la noche.","Muitas lojas fecham ao meio-dia e abrem a partir das 17h30 ou 18h. A rua 12 de Abril ganha vida à tarde e à noite."],
+["Repelente","Repelente","Al atardecer, cerca del río, aparecen los jejenes. Llevá repelente.","No fim da tarde, perto do rio, aparecem os mosquitinhos. Leve repelente."],
+["Papel higiénico","Papel higiênico","Va directo al inodoro. En el tacho, solo toallitas, algodón, hilo dental o apósitos.","Vai direto no vaso. Na lixeira, só lenços umedecidos, algodão, fio dental ou absorventes."],
+["Check-out","Check-out","Hasta las 10. Dejá las llaves en el mismo cofre donde las retiraste.","Até as 10h. Deixe as chaves no mesmo cofre onde as pegou."]];
+let L="es";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ES={};document.querySelectorAll("[data-t]").forEach(e=>ES[e.dataset.t]=e.textContent);T.es=ES;
+function render(){
+ const pt=L==="pt",ver=T[L].ver||"Ver →";
+ document.getElementById("g-hacer").innerHTML=H.map(h=>`<details class="c x"><summary><span class="tag">${esc(h.tag)}</span><h3>${esc(h.t[pt?1:0])}</h3><p>${esc(h.d[pt?1:0])}</p><span class="more">${pt?"Ver detalhes":"Ver detalles"}</span></summary><ul>${h.i.map(r=>`<li><b>${esc(r[pt?1:0])}</b> ${esc(r[2])}</li>`).join("")}</ul>${h.m?`<a class="go" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.m)}">${pt?"Como chegar →":"Cómo llegar →"}</a>`:""}</details>`).join("");
+ document.getElementById("g-comer").innerHTML=C.map(c=>`<div class="c"><span class="tag">${esc(c[1])}</span><h3>${esc(c[0])}</h3><p>${esc(pt?c[3]:c[2])}</p></div>`).join("")+`<div class="c"><span class="tag">${pt?"Guia oficial":"Guía oficial"}</span><h3>${pt?"Toda a gastronomia":"Toda la gastronomía"}</h3><p>${pt?"Lista completa de restaurantes de Colón.":"Lista completa de restaurantes de Colón."}</p><a class="go" href="https://turismocolon.s.gy/gastronomia">${esc(ver)}</a></div>`;
+ document.getElementById("g-tips").innerHTML=P.map(p=>`<div class="tip"><b>${esc(pt?p[1]:p[0])}</b><span>${esc(pt?p[3]:p[2])}</span></div>`).join("");
+ document.querySelectorAll("[data-t]").forEach(e=>{const v=T[L][e.dataset.t];if(v)e.textContent=v});
+ document.documentElement.lang=pt?"pt":"es";
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("yoli-lang",L)}catch(e){}render()}));
+try{const s=localStorage.getItem("yoli-lang");if(s==="pt")L="pt"}catch(e){}
+render();
+}
+</script>
+</body>
+</html>
